@@ -1,0 +1,28 @@
+# FastAPI & server
+fastapi>=0.109
+uvicorn[standard]>=0.27
+
+# Database & cache
+supabase>=2.3
+redis>=5.0
+python-dotenv>=1.0
+
+# Auth
+python-jose[cryptography]>=3.3
+passlib[bcrypt]>=1.7
+
+# Scheduler
+apscheduler>=3.10
+
+# ML
+prophet>=1.1
+pandas>=2.0
+
+# Notifications
+sendgrid>=6.11
+twilio>=8.11
+httpx>=0.26
+
+# Utils
+pydantic>=2.6
+pydantic-settings>=2.1

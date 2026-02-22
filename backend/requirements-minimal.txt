@@ -1,0 +1,3 @@
+fastapi uvicorn[standard] supabase redis python-dotenv
+python-jose[cryptography] passlib[bcrypt] apscheduler
+sendgrid twilio httpx pydantic pydantic-settings

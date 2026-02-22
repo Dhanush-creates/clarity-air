@@ -1,0 +1,52 @@
+# Environment and secrets (never commit)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+clarity-air/.env
+*.env
+
+# Backend
+__pycache__/
+*.pyc
+*.pyo
+backend/.venv/
+backend/venv/
+backend/*.pyc
+backend/.pytest_cache/
+backend/*.egg-info/
+backend/dist/
+backend/build/
+
+# Frontend (Vite/React)
+node_modules/
+frontend/node_modules/
+clarity-air/node_modules/
+dist/
+frontend/dist/
+clarity-air/dist/
+*.local
+
+# Logs and debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Optional
+.cache/
+coverage/
+*.tgz
